@@ -21,7 +21,7 @@ const geistMono = Geist_Mono({
 
 const plausibleDomain = "sprites.trebeljahr.com";
 const plausibleScriptUrl =
-  "https://plausible.trebeljahr.com/js/script.file-downloads.hash.outbound-links.pageview-props.revenue.tagged-events.js";
+  "https://plausible.trebeljahr.com/js/script.file-downloads.outbound-links.pageview-props.revenue.tagged-events.js";
 
 const siteDescription =
   "Prepare sprite sheets for your game. Remove backgrounds, set pivots, trace collision shapes, and export assets in the browser or CLI.";
